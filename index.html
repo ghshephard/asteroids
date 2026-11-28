@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Asteroids · vorga.org</title>
+  <meta name="description" content="Classic 1979-style vector Asteroids in the browser: thrust, turn, and shoot rocks into smaller rocks.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='black'/><path d='M8 4 L18 3 L26 9 L28 19 L22 28 L11 27 L4 19 L5 10 Z' fill='none' stroke='white' stroke-width='2' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+  <div id="app">
+    <nav class="bar">
+      <a class="home" href="https://www.vorga.org/">&larr; vorga.org</a>
+      <div class="tools">
+        <button id="btn-pause" type="button" aria-label="Pause">PAUSE</button>
+        <button id="btn-mute" type="button" aria-label="Mute">SOUND ON</button>
+      </div>
+    </nav>
+    <div id="stage">
+      <canvas id="screen" width="1024" height="768" aria-label="Asteroids game screen"></canvas>
+    </div>
+    <div id="touch" aria-hidden="true">
+      <div class="cluster">
+        <button id="btn-left" type="button">&#8630;</button>
+        <button id="btn-right" type="button">&#8631;</button>
+      </div>
+      <div class="cluster">
+        <button id="btn-hyper" type="button" class="small">HYPER</button>
+        <button id="btn-thrust" type="button" class="small">THRUST</button>
+        <button id="btn-fire" type="button">FIRE</button>
+      </div>
+    </div>
+    <p class="help">&larr; &rarr; or A/D turn &middot; &uarr; or W thrust &middot; Space fires &middot; Shift or S hyperspace &middot; P pauses &middot; M mutes</p>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
